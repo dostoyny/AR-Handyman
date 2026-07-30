@@ -1,0 +1,42 @@
+name: Build Quest 3 APK
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Cache Library folder
+        uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-Quest3-${{ hashFiles('Assets/**', 'Packages/manifest.json') }}
+          restore-keys: |
+            Library-Quest3-
+
+      - name: Build Unity Project
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        with:
+          targetPlatform: Android
+          buildMethod: ARHandyman.Build.BuildCommand.BuildQuestAPK
+          customParameters: -quit -batchmode -nographics
+          projectPath: .
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AR-Handyman-Quest3
+          path: build/Android/Android.apk
+          retention-days: 14

@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: d4e5f6a7b8c901234567890123456789
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: AR-Handyman
+  productName: AR-Handyman
+  defaultScreenWidth: 1024
+  defaultScreenHeight: 768
+  XboxOneBackgroundColor: {r: 0, g: 0, b: 0, a: 1}
+  XboxOneSplashScreen: {fileID: 0}
+  XboxOneEnabled: 0
+  XboxOneD3D11: 0
+  XboxOneGameRating: {}
+  XboxOneIsIdentityNameSupported: 0
+  XboxOneEnhancedXboxCompatibilityMode: 0
+  vrSupported: 1
+  isIconEnabled: 0
+  useVulkan: 0
+  colorSpace: 0
+  m_RenderingPath: 1
+  depthTextureMode: 0
+  splashScreenBackgroundColor: {r: 0.078, g: 0.678, b: 0.678, a: 1}
+  splashScreenShowLogo: 1
+  vrSettings:
+    cardboard:
+      depthFormat: 0
+      enableTransitionView: 0
+    daydream:
+      enabled: 0
+    oculus:
+      sharedDepthBuffer: 1
+      v2Signing: 1
+  metroSplashScreenBackgroundColor: {r: 0, g: 0, b: 0, a: 1}
+  tizenSplashScreenBackgroundColor: {r: 0, g: 0, b: 0, a: 1}
+  androidSupportedAspectRatio: 1
+  androidMaxAspectRatio: 2.1
+  applicationIdentifier:
+    Android: com.arhandyman.app
+    Standalone: com.arhandyman.app
+  buildNumber:
+    Android: 1
+  AndroidKeystoreName: 
+  AndroidKeystorePass: 
+  AndroidKeyaliasName: 
+  AndroidKeyaliasPass: 
+  AndroidBuildApkPerCpuArchitecture: 0
+  AndroidTargetDeviceArmV7: 0
+  AndroidTargetDevices: 2
+  AndroidMinSdkVersion: 29
+  AndroidTargetSdkVersion: 32
+  AndroidPreferredInstallLocation: 1
+  aotOptions: 
+  stripEngineCode: 1
+  iPhoneStrippingLevel: 0
+  iPhoneScriptCallOptimization: 0
+  ScriptingDefineSymbols:
+    Android: OCULUS XR_OPENVR;USE_OPENXR
+  scriptingRuntimeVersion: 1
+  gcIncremental: 1
+  gcWBarrierValidation: 0
+  apiCompatibilityLevelPerPlatform:
+    Android: 3
+  m_RenderingPath: 1
+  m_MobileRenderingPath: 1
+  metroRenderingContext: 0
+  wiiUTargetDisplay: 0
+  gpuSkinning: 1
+  xboxOneEnable4kGameDVR: 0
+  xboxOneUseLegacyInput: 0
+  m_StereoRenderingPath: 2
+  m_ActiveColorSpace: 0
+  m_SpriteBatching: 1
+  m_GPUInstancing: 1
+  graphicsJobs: 0
+  m_BuildTargetGraphicsJobs:
+    Android: 1
+  m_BuildTargetGraphicsJobMode:
+    Android: 0

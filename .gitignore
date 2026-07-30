@@ -1,0 +1,49 @@
+# === Unity generated files ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# === Memory captures ===
+memory_snapshots/
+
+# === Asset meta files (keep in repo) ===
+# *.meta  -- uncomment to exclude
+
+# === JetBrains Rider ===
+.idea/
+
+# === VS Code ===
+.vscode/
+
+# === Visual Studio ===
+.vs/
+
+# === OS generated files ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# === Gradle / Android ===
+*.gradle
+local.properties
+*.keystore
+*.jks
+
+# === APK / AAB builds ===
+*.apk
+*.aab
+
+# === Packages (keep manifest, ignore cache) ===
+Packages/*.csproj
+
+# === Secrets ===
+.env
+*.secret
